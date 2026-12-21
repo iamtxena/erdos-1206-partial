@@ -10,7 +10,12 @@
 ## Body
 **Large explicit cube-Sidon sets.** These verified sets go well beyond the site's existing N=191 data:
 
-WITNESS_TABLE
+| N | |A| | |A|/N | Checked pairs a ≤ b | Duplicates | Witness file |
+|---:|---:|---:|---:|---:|---|
+| 10,000 | 6,776 | 0.677600 | 22,960,476 | 0 | `computational/witnesses/A10000_6776.txt.gz` |
+| 100,000 | 60,481 | 0.604810 | 1,829,005,921 | 0 | `computational/witnesses/A100000_60481.txt.gz` |
+| 1,000,000 | 542,826 | 0.542826 | 147,330,304,551 | 0 | `computational/witnesses/A1000000_542826.txt.gz` |
+| 1,300,000 | 697,572 | 0.536594 | 243,303,696,378 | 0 | `computational/witnesses/A1300000_697572.txt.gz` |
 
 Every set was checked by exact enumeration of all a≤b cube sums. The number of distinct pairs equals n(n+1)/2, and there are 0 duplicates. The densities decline slowly (density·√ln N ≈ 2.01–2.06). This is consistent with, but does not prove, a limit of 0.
 
