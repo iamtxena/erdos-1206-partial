@@ -1,0 +1,10 @@
+name = "erdos1206"
+version = "0.1.0"
+defaultTargets = ["Erdos1206", "erdos1206"]
+
+[[lean_lib]]
+name = "Erdos1206"
+
+[[lean_exe]]
+name = "erdos1206"
+root = "Main"
