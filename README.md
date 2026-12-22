@@ -2,6 +2,8 @@
 
 Author: **Txena**. Problem: https://www.erdosproblems.com/1206. Does {1³,…,N³} contain a Sidon set of size ≫ N? The problem is **still open**. This repository does **not** solve it.
 
+**Headline result (for reviewers):** the headline theorem is `Cofactors.cubeSidon_upper_bound_256`, a kernel-checked Lean 4 proof that every cube-Sidon A ⊆ [1,N] satisfies |A| ≤ 0.924575667·N + 2²⁰ (from 12 primes and 256 disjoint collision rows), stated alongside the certified scalar-method barrier `PrefixTree.SplitBarrier.split_ceiling`; this explicit bound is **not** claimed to beat existing literature bounds — the contribution is the verified formalization, the exact reductions, and the scalar-potential barrier.
+
 ## Package A: Lean 4 library (`Erdos1206/`)
 - Lean `leanprover/lean4:v4.37.1`, no Mathlib, 226 `.lean` files, 3,358 theorem/lemma declarations.
 - **0 `sorry`, 0 custom `axiom`s.** The open conjecture is stated only as `def Erdos1206Conjecture : Prop`. It is not proved.
